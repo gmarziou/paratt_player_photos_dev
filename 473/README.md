@@ -1,0 +1,11 @@
+# MORALES Jordi (SPAIN, Man, Class 7)
+
+- [![Juan Antonio Liñán (Brunette, 2004)](259-sm.jpg)](259.jpg) &copy; Juan Antonio Liñán (Brunette, 2004)
+- [![Gaël Marziou (Split, 2011)](260-sm.jpg)](260.jpg) &copy; Gaël Marziou (Split, 2011)
+- [![Gaël Marziou (London, 2012)](865-sm.jpg)](865.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Gaël Marziou (Lasko, 2014)](261-sm.jpg)](261.jpg) &copy; Gaël Marziou (Lasko, 2014)
+- [![Sportida (Celje, 2018)](1704-sm.jpg)](1704.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Saint Quentin en Yveline, 2023)](2271-sm.jpg)](2271.jpg) &copy; Rémi Gros (Saint Quentin en Yveline, 2023)
+- [![Alvaro Diaz (Platja d'Aro, 2024)](2813-sm.jpg)](2813.jpg) &copy; Alvaro Diaz (Platja d'Aro, 2024)
+- [![Manca Meglic (Lasko, 2024)](2697-sm.jpg)](2697.jpg) &copy; Manca Meglic (Lasko, 2024)
+- [![Bogdan Pasek (Wladyslawowo, 2024)](2546-sm.jpg)](2546.jpg) &copy; Bogdan Pasek (Wladyslawowo, 2024)

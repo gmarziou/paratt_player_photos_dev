@@ -1,0 +1,10 @@
+# BOUVAIS Thomas (FRANCE, Man, Class 8)
+
+- [![Gaël Marziou (Cherbourg, 2009)](1230-sm.jpg)](1230.jpg) &copy; Gaël Marziou (Cherbourg, 2009)
+- [![Gaël Marziou (London, 2012)](955-sm.jpg)](955.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Richard Kalocsai (Rio de Janeiro, 2016)](1470-sm.jpg)](1470.jpg) &copy; Richard Kalocsai (Rio de Janeiro, 2016)
+- [![Alvaro Diaz (Almeria, 2018)](1781-sm.jpg)](1781.jpg) &copy; Alvaro Diaz (Almeria, 2018)
+- [![Sportida (Celje, 2018)](1632-sm.jpg)](1632.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1894-sm.jpg)](1894.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2221-sm.jpg)](2221.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![Alvaro Diaz (Platja d'Aro, 2024)](2758-sm.jpg)](2758.jpg) &copy; Alvaro Diaz (Platja d'Aro, 2024)

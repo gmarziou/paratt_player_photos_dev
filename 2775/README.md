@@ -1,0 +1,12 @@
+# SCHMIDBERGER Thomas (GERMANY, Man, Class 3)
+
+- [![Joachim Gögel (Wuppertal, 2007)](510-sm.jpg)](510.jpg) &copy; Joachim Gögel (Wuppertal, 2007)
+- [![Joachim Gögel (Cluj-Napoca, 2008)](511-sm.jpg)](511.jpg) &copy; Joachim Gögel (Cluj-Napoca, 2008)
+- [![Gaël Marziou (Genova, 2009)](1229-sm.jpg)](1229.jpg) &copy; Gaël Marziou (Genova, 2009)
+- [![Gaël Marziou (London, 2012)](839-sm.jpg)](839.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Gaël Marziou (Lignano, 2013)](837-sm.jpg)](837.jpg) &copy; Gaël Marziou (Lignano, 2013)
+- [![Gaël Marziou (Beijing, 2014)](838-sm.jpg)](838.jpg) &copy; Gaël Marziou (Beijing, 2014)
+- [![Rémi Gros (Tokyo, 2021)](2013-sm.jpg)](2013.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2109-sm.jpg)](2109.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![Dragan B. Nikolic (Podgorica, 2024)](2930-sm.jpg)](2930.jpg) &copy; Dragan B. Nikolic (Podgorica, 2024)
+- [![ITTF (Pattaya, 2026)](3007-sm.jpg)](3007.jpg) &copy; ITTF (Pattaya, 2026)

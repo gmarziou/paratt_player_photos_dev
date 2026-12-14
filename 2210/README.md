@@ -1,0 +1,3 @@
+# ABREU Dina (BRAZIL, Woman, Class 6)
+
+- [![Carlos Koyama (Rio de Janeiro, 2010)](634-sm.jpg)](634.jpg) &copy; Carlos Koyama (Rio de Janeiro, 2010)

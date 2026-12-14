@@ -1,0 +1,10 @@
+# OZTURK Abdullah (TURKIYE, Man, Class 4)
+
+- [![Gaël Marziou (Lasko, 2008)](3-sm.jpg)](3.jpg) &copy; Gaël Marziou (Lasko, 2008)
+- [![Gaël Marziou (Split, 2011)](874-sm.jpg)](874.jpg) &copy; Gaël Marziou (Split, 2011)
+- [![Gaël Marziou (Beijing, 2014)](875-sm.jpg)](875.jpg) &copy; Gaël Marziou (Beijing, 2014)
+- [![Sportida (Celje, 2018)](1709-sm.jpg)](1709.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1994-sm.jpg)](1994.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Bogdan Pasek (Wladyslawowo, 2024)](2552-sm.jpg)](2552.jpg) &copy; Bogdan Pasek (Wladyslawowo, 2024)
+- [![ITTF (Pattaya, 2026)](3070-sm.jpg)](3070.jpg) &copy; ITTF (Pattaya, 2026)
+- [![ITTF (Pattaya, 2026)](3069-sm.jpg)](3069.jpg) &copy; ITTF (Pattaya, 2026)

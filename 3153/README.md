@@ -1,0 +1,10 @@
+# DAHLEN Aida (NORWAY, Woman, Class 8)
+
+- [![Gaël Marziou (Lignano, 2010)](577-sm.jpg)](577.jpg) &copy; Gaël Marziou (Lignano, 2010)
+- [![Gaël Marziou (London, 2012)](850-sm.jpg)](850.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Gaël Marziou (Hyè?res, 2014)](851-sm.jpg)](851.jpg) &copy; Gaël Marziou (Hyè?res, 2014)
+- [![Alvaro Diaz (Almeria, 2018)](1780-sm.jpg)](1780.jpg) &copy; Alvaro Diaz (Almeria, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1909-sm.jpg)](1909.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2201-sm.jpg)](2201.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![Manca Meglic (Lasko, 2024)](2661-sm.jpg)](2661.jpg) &copy; Manca Meglic (Lasko, 2024)
+- [![Bogdan Pasek (Wladyslawowo, 2024)](2537-sm.jpg)](2537.jpg) &copy; Bogdan Pasek (Wladyslawowo, 2024)

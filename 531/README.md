@@ -1,0 +1,11 @@
+# MERRIEN Florian (FRANCE, Man, Class 3)
+
+- [![Gaël Marziou (Jesolo, 2005)](1112-sm.jpg)](1112.jpg) &copy; Gaël Marziou (Jesolo, 2005)
+- [![Gaël Marziou (Montreux, 2006)](172-sm.jpg)](172.jpg) &copy; Gaël Marziou (Montreux, 2006)
+- [![Gaël Marziou (Beijing, 2008)](171-sm.jpg)](171.jpg) &copy; Gaël Marziou (Beijing, 2008)
+- [![Gaël Marziou (Beijing, 2014)](1021-sm.jpg)](1021.jpg) &copy; Gaël Marziou (Beijing, 2014)
+- [![Morten Olsen (Vejle, 2015)](1399-sm.jpg)](1399.jpg) &copy; Morten Olsen (Vejle, 2015)
+- [![Sportida (Celje, 2018)](1761-sm.jpg)](1761.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1983-sm.jpg)](1983.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2146-sm.jpg)](2146.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![ITTF (Pattaya, 2026)](3169-sm.jpg)](3169.jpg) &copy; ITTF (Pattaya, 2026)

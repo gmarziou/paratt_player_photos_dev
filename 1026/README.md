@@ -1,0 +1,10 @@
+# BRUNELLI Michela (ITALY, Woman, Class 3)
+
+- [![Gaël Marziou (Kranjska Gora, 2007)](928-sm.jpg)](928.jpg) &copy; Gaël Marziou (Kranjska Gora, 2007)
+- [![Gaël Marziou (Lasko, 2008)](736-sm.jpg)](736.jpg) &copy; Gaël Marziou (Lasko, 2008)
+- [![Gaël Marziou (Lasko, 2011)](1421-sm.jpg)](1421.jpg) &copy; Gaël Marziou (Lasko, 2011)
+- [![Gaël Marziou (London, 2012)](844-sm.jpg)](844.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Sportida (Celje, 2018)](1633-sm.jpg)](1633.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1892-sm.jpg)](1892.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2217-sm.jpg)](2217.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![Manca Meglic (Lasko, 2024)](2639-sm.jpg)](2639.jpg) &copy; Manca Meglic (Lasko, 2024)

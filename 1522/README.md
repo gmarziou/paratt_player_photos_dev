@@ -1,0 +1,11 @@
+# PARTYKA Natalia (POLAND, Woman, Class 10)
+
+- [![Gaël Marziou (Montreux, 2006)](750-sm.jpg)](750.jpg) &copy; Gaël Marziou (Montreux, 2006)
+- [![Gaël Marziou (Kranjska Gora, 2007)](751-sm.jpg)](751.jpg) &copy; Gaël Marziou (Kranjska Gora, 2007)
+- [![Gaël Marziou (Beijing, 2008)](821-sm.jpg)](821.jpg) &copy; Gaël Marziou (Beijing, 2008)
+- [![Gaël Marziou (Gwangju, 2010)](820-sm.jpg)](820.jpg) &copy; Gaël Marziou (Gwangju, 2010)
+- [![Gaël Marziou (Beijing, 2014)](1040-sm.jpg)](1040.jpg) &copy; Gaël Marziou (Beijing, 2014)
+- [![Morten Olsen (Vejle, 2015)](1369-sm.jpg)](1369.jpg) &copy; Morten Olsen (Vejle, 2015)
+- [![Sportida (Celje, 2018)](1710-sm.jpg)](1710.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](1998-sm.jpg)](1998.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![ITTF (Pattaya, 2026)](3050-sm.jpg)](3050.jpg) &copy; ITTF (Pattaya, 2026)

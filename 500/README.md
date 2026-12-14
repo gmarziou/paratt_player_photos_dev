@@ -1,0 +1,13 @@
+# LAFAYE Isabelle (FRANCE, Woman, Class 2)
+
+- [![Gaël Marziou (Atlanta, 1996)](819-sm.jpg)](819.jpg) &copy; Gaël Marziou (Atlanta, 1996)
+- [![Gaël Marziou (Paris, 1998)](818-sm.jpg)](818.jpg) &copy; Gaël Marziou (Paris, 1998)
+- [![Gaël Marziou (Sydney, 2000)](817-sm.jpg)](817.jpg) &copy; Gaël Marziou (Sydney, 2000)
+- [![Gaël Marziou (Taipei, 2002)](816-sm.jpg)](816.jpg) &copy; Gaël Marziou (Taipei, 2002)
+- [![Gaël Marziou (Jesolo, 2005)](815-sm.jpg)](815.jpg) &copy; Gaël Marziou (Jesolo, 2005)
+- [![Gaël Marziou (Montreux, 2006)](668-sm.jpg)](668.jpg) &copy; Gaël Marziou (Montreux, 2006)
+- [![Gaël Marziou (Beijing, 2008)](823-sm.jpg)](823.jpg) &copy; Gaël Marziou (Beijing, 2008)
+- [![Gaël Marziou (Lasko, 2010)](835-sm.jpg)](835.jpg) &copy; Gaël Marziou (Lasko, 2010)
+- [![Gaël Marziou (London, 2012)](836-sm.jpg)](836.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Gaël Marziou (Lasko, 2015)](1362-sm.jpg)](1362.jpg) &copy; Gaël Marziou (Lasko, 2015)
+- [![Rémi Gros (Tokyo, 2021)](2061-sm.jpg)](2061.jpg) &copy; Rémi Gros (Tokyo, 2021)

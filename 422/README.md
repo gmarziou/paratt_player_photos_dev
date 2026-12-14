@@ -1,0 +1,12 @@
+# ROSENMEIER Peter (DENMARK, Man, Class 6)
+
+- [![Dan-Ole Lilje (Malmö - Sweden, 2007)](422-sm.jpg)](422.jpg) &copy; Dan-Ole Lilje (Malmö - Sweden, 2007)
+- [![Gaël Marziou (Beijing, 2008)](885-sm.jpg)](885.jpg) &copy; Gaël Marziou (Beijing, 2008)
+- [![Gaël Marziou (London, 2012)](886-sm.jpg)](886.jpg) &copy; Gaël Marziou (London, 2012)
+- [![Gaël Marziou (Lignano, 2013)](887-sm.jpg)](887.jpg) &copy; Gaël Marziou (Lignano, 2013)
+- [![Morten Olsen (Vejle, 2015)](1406-sm.jpg)](1406.jpg) &copy; Morten Olsen (Vejle, 2015)
+- [![Sportida (Celje, 2018)](1723-sm.jpg)](1723.jpg) &copy; Sportida (Celje, 2018)
+- [![Rémi Gros (Tokyo, 2021)](2007-sm.jpg)](2007.jpg) &copy; Rémi Gros (Tokyo, 2021)
+- [![Alba Pacheco (Platja d'Aro, 2022)](2114-sm.jpg)](2114.jpg) &copy; Alba Pacheco (Platja d'Aro, 2022)
+- [![Rémi Gros (Saint Quentin en Yveline, 2023)](2258-sm.jpg)](2258.jpg) &copy; Rémi Gros (Saint Quentin en Yveline, 2023)
+- [![Bogdan Pasek (Wladyslawowo, 2024)](2558-sm.jpg)](2558.jpg) &copy; Bogdan Pasek (Wladyslawowo, 2024)
